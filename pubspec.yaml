@@ -4,6 +4,7 @@ description: >
   with Google MediaPipe Face Landmarker to detect 478 facial landmarks and render
   any PNG image as an overlay on detected faces via CustomPainter.
 version: 0.1.0
+repository: https://github.com/humairaashraf766/face_overlay
 
 environment:
   sdk: ^3.7.0
