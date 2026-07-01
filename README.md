@@ -3,7 +3,7 @@
 A Flutter plugin that detects faces in real time using **Google MediaPipe Face Landmarker** and renders any PNG image as an AR overlay on every detected face — works on both Android and iOS.
 
 <p align="center">
-  <img src="doc/demo.jpeg" alt="Face overlay demo" width="320"/>
+  <img src="https://raw.githubusercontent.com/humairaashraf766/face_overlay/main/doc/demo.jpeg" alt="Face overlay demo" width="320"/>
 </p>
 
 ## Features
