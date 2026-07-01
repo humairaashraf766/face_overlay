@@ -52,9 +52,10 @@ packages:
   face_overlay:
     dependency: "direct main"
     description:
-      path: ".."
-      relative: true
-    source: path
+      name: face_overlay
+      sha256: "073fe9b355f548dd2c7f6a515b44c1672e3e246b0ada9df6ae34bce45ab7cfab"
+      url: "https://pub.dev"
+    source: hosted
     version: "0.1.0"
   fake_async:
     dependency: transitive

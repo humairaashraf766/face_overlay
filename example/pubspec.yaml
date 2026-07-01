@@ -9,8 +9,7 @@ dependencies:
   flutter:
     sdk: flutter
 
-  face_overlay:
-    path: ../
+  face_overlay: ^0.1.0
 
   permission_handler: ^11.3.0
   cupertino_icons: ^1.0.8
