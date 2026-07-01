@@ -1,0 +1,35 @@
+name: face_overlay
+description: >
+  Real-time AR face overlay for Flutter. Uses CameraX (Android) and AVFoundation (iOS)
+  with Google MediaPipe Face Landmarker to detect 478 facial landmarks and render
+  any PNG image as an overlay on detected faces via CustomPainter.
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.0
+  flutter: '>=3.10.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.0.2
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.face_overlay
+        pluginClass: FaceOverlayPlugin
+      ios:
+        pluginClass: FaceOverlayPlugin
+
+  # Model file bundled with the plugin — apps get it automatically.
+  # Download face_landmarker.task and place it at face_overlay/assets/face_landmarker.task:
+  # https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/latest/face_landmarker.task
+  assets:
+    - assets/face_landmarker.task
